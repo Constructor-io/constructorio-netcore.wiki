@@ -37,7 +37,7 @@ Information about the user will be passed with each request using the `UserInfo`
 
 ```cs
 UserInfo userInfo = new UserInfo("ConstructorioID_client_id cookie", 1); // These values come from `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies, respectively.
-userInfo.SetForwardedFor("30.19.91.1, 293.19.20.21, 90.28.39.22");
+userInfo.SetForwardedFor("30.19.91.1"); // The ip the request originated from
 userInfo.SetUserAgent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/99.0.4844.84 Safari/537.36");
 userInfo.SetUserId("user-id-1"); // This value is a unique internal identifier for a logged in user.
 
